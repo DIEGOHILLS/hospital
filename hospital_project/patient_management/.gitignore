@@ -1,0 +1,207 @@
+# --- Environment ---
+# Ignore virtual environment folders. The name can vary (venv, env, .venv, etc.).
+# Your dependencies should be managed by a requirements.txt or pyproject.toml file.
+/venv/
+/env/
+/.venv/
+/env.bak/
+/venv.bak/
+/__pypackages__/
+
+# Ignore environment variables files.
+# These contain secrets and should never be committed.
+# Use a .env.example file to show what variables are needed.
+.env*
+!/.env.example
+
+# --- Django ---
+# Ignore the local SQLite database.
+# Production should use a more robust database like PostgreSQL.
+db.sqlite3
+db.sqlite3-journal
+
+# Ignore user-uploaded media files.
+# These are environment-specific and can become very large.
+/media/
+
+# Ignore the directory where `collectstatic` places files.
+# This is generated in each environment. Your source static files should be in an app's `static/` directory.
+/static_root/
+/staticfiles/
+
+# Ignore log files.
+*.log
+logs/
+
+# Ignore local settings files. A common pattern is to import a `local_settings.py`
+# from your main settings file, which is not tracked in git.
+local_settings.py
+local.py
+
+# --- Python ---
+# Ignore Python bytecode and compiled files.
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore distribution and packaging files.
+/build/
+/develop-eggs/
+/dist/
+/downloads/
+/eggs/
+/.eggs/
+/lib/
+/lib64/
+/parts/
+/sdist/
+/var/
+/wheels/
+*.egg-info/
+*.egg
+*.so
+
+# --- Testing & Coverage ---
+# Ignore testing and code coverage artifacts.
+.tox/
+.nox/
+.coverage
+.coverage.*
+/htmlcov/
+.pytest_cache/
+.hypothesis/
+
+# --- Caching ---
+# Ignore caches from linters and type checkers.
+.mypy_cache/
+.ruff_cache/
+.pyre/
+
+# --- IDE / Editor ---
+# Ignore IDE-specific configuration files.
+
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.history/
+
+# PyCharm
+.idea/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+
+# --- OS Files ---
+# Ignore OS-generated files.
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# --- Notebooks ---
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints
+
+# --- Dependencies ---
+# Ignore the node_modules directory, which contains all project dependencies.
+# These are installed via `npm install` or `yarn install` using the package.json file.
+/node_modules/
+
+# --- Next.js ---
+# Ignore the build output directory. This is generated when you run `next build`.
+/.next/
+
+# Ignore the static export directory. This is generated when you run `next export`.
+/out/
+
+# Next.js automatically generates this file for TypeScript projects.
+# It's often recommended to commit this file, but some teams prefer to ignore it
+# and generate it on postinstall. Uncomment if you want to ignore it.
+# next-env.d.ts
+
+# --- Environment Variables ---
+# Ignore all local environment variable files.
+# These files contain secrets and environment-specific configurations.
+# A `.env.example` file should be committed to show what variables are needed.
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# --- Build & Production ---
+# General build output folders that might be used by other tools.
+/build/
+/dist/
+/.vercel/
+
+# --- Logs ---
+# Ignore log files from npm, yarn, or other tools.
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- Testing & Coverage ---
+# Ignore reports and caches from testing frameworks like Jest, Vitest, or Cypress.
+/coverage/
+.nyc_output/
+/cypress/videos/
+/cypress/screenshots/
+
+# --- Caching ---
+# Ignore caches from various tools.
+.eslintcache
+.stylelintcache
+.prettiercache
+.swc/
+
+# --- IDE / Editor ---
+# Ignore IDE-specific configuration files.
+
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.history/
+
+# WebStorm / JetBrains
+.idea/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# --- OS Generated Files ---
+# Ignore OS-generated files that have no place in a repository.
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
